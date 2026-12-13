@@ -1,0 +1,20 @@
+{
+  "name": "bitfields",
+  "package": "bitfields",
+  "version": "1.0.0",
+  "title": "مكتبة bitfields للغة APL",
+  "description": "مكتبة bitfields للغة APL. كلمات عربية للغة APL تلف حزمة bitfields.",
+  "entry": "bitfields_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bitfields"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bitfields"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bitfields"
+}
